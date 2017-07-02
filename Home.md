@@ -6,4 +6,4 @@
 5. [Troubleshooting](https://github.com/jmgirard/CARMA/wiki/5.-Troubleshooting)
 
 ### Documentation Version
-Documentation is currently being updated for CARMA v14.00.
+Documentation has been updated for CARMA v14.00.
